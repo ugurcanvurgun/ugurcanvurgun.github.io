@@ -8,7 +8,7 @@ entries_layout: grid
 classes: wide
 ---
 
-<div style="text-align:center; display:flex; justify-content:center; align-items:center; gap:42px; margin-bottom: 20px;">
+<div style="text-align:center; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:20px 42px; margin-bottom: 20px;">
     <a href="https://www.upenn.edu/" style="display: flex; align-items: center;">
         <img src="/assets/images/pennlogo.png" alt="The University of Pennsylvania Logo" style="width: auto; height: 45px;"/> <!-- Height adjusted to 30% smaller -->
     </a>
@@ -38,23 +38,14 @@ Before that, I had a B.A. degree in Business Administration from <a href="https:
 <!-- Images Section -->
 <br><br>
 
-<!-- Row 1: Picture1, Picture4, and Picture5 decreased in size -->
-<div style="display: flex; justify-content: center; align-items: center; margin-bottom: 20px;">
-  <img src="/assets/images/picture1.jpg" alt="Ugurcan Vurgun" style="width: calc(356px * 0.8); height: calc(200px * 0.8); border:3px solid black; margin: 10px;">
-  <img src="/assets/images/picture4.jpg" alt="Ugurcan Vurgun" style="width: calc(356px * 0.7); height: calc(200px * 0.8); border:3px solid black; margin: 10px;">
-  <img src="/assets/images/picture5.jpg" alt="Ugurcan Vurgun" style="width: calc(356px * 0.8); height: calc(200px * 0.8); border:3px solid black; margin: 10px;">
+<div class="photo-row">
+  <img class="ph-land" src="/assets/images/picture1.jpg" alt="Ugurcan Vurgun working at a desk">
+  <img class="ph-land-sm" src="/assets/images/picture4.jpg" alt="Ugurcan Vurgun giving a talk">
+  <img class="ph-land" src="/assets/images/picture5.jpg" alt="Ugurcan Vurgun by the Bosphorus">
 </div>
-
-
-
-<!-- Row 2: Vurgun_Elidor (center aligned) -->
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/Vurgun_Elidor.jpg" alt="Ugurcan Vurgun" style="width:300px; height:450px; border:3px solid black; display: inline-block; margin: 10px;">
+<div class="photo-row">
+  <img class="ph-port" src="/assets/images/Vurgun_Elidor.jpg" alt="Ugurcan Vurgun at an event">
 </div>
-
-
-<!-- Row 3: Sales teams (center aligned) -->
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/picture6.jpg" alt="Ugurcan Vurgun" style="width:487px; height:300px; border:3px solid black; display: inline-block; margin: 10px;">
+<div class="photo-row">
+  <img class="ph-wide" src="/assets/images/picture6.jpg" alt="Ugurcan Vurgun with sales teams at Unilever">
 </div>
-

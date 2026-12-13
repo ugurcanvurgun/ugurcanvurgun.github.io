@@ -24,3 +24,33 @@ a:focus {
 .masthead a {
   text-decoration: none;
 }
+
+/* Footer sits on a dark background, so keep its links light */
+.page__footer a {
+  color: inherit !important;
+}
+.page__footer a:hover,
+.page__footer a:focus {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+/* Responsive photo rows (About page) */
+.photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.photo-row img {
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: cover;
+  border: 3px solid black;
+}
+.photo-row .ph-land    { width: 285px; aspect-ratio: 356 / 200; }
+.photo-row .ph-land-sm { width: 249px; aspect-ratio: 249 / 160; }
+.photo-row .ph-port    { width: 300px; aspect-ratio: 2 / 3; }
+.photo-row .ph-wide    { width: 487px; aspect-ratio: 487 / 300; }
