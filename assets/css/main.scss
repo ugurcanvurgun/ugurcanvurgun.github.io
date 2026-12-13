@@ -76,3 +76,14 @@ p + .photo-row,
 .author__name {
   display: none;
 }
+
+/* Links inside page text: a calm steel blue, distinguishable from the black body text.
+   Navigation, sidebar, titles and footer keep the charcoal link color. */
+.page__content a:not(.btn) {
+  color: #2b5f9e !important;
+}
+.page__content a:not(.btn):hover,
+.page__content a:not(.btn):focus {
+  color: #011f5b !important;
+  text-decoration: underline;
+}
