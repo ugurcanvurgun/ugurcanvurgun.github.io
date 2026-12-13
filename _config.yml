@@ -81,7 +81,7 @@ baidu_site_verification  :
 
 # Social Sharing
 twitter:
-  username               : ugurcan_vurgun
+  username               :
 facebook:
   username               :
   app_id                 :
@@ -119,9 +119,6 @@ author:
    # - label: "Penn IBI"
     #  icon: "fas fa-fw fa-link"
      # url: "https://www.med.upenn.edu/apps/faculty/index.php/g275/p9199700"
-    - label: "𝕏"
-      icon: "fas fa-fw fa-link"
-      url: "https://twitter.com/ugurcan_vurgun"
     #- label: "Facebook"
      # icon: "fab fa-fw fa-facebook-square"
       # url: "https://facebook.com/"
@@ -135,9 +132,6 @@ author:
 # Site Footer
 footer:
   links:
-    - label: "𝕏"
-      icon: "fas fa-fw fa-link"
-      url: https://twitter.com/ugurcan_vurgun
     #- label: "Facebook"
      # icon: "fab fa-fw fa-facebook-square"
       # url:
