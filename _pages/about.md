@@ -17,26 +17,17 @@ classes: wide
     </a>
 </div>
 
-<space>
 <p>
 I have a Ph.D. from the University of Pennsylvania, where I worked with <a href="https://www.langcoglab.com/current-lab-members">Dr. Anna Papafragou</a> on creating behavioral and computational models to explore the interaction between language and human cognitive systems. I worked with <a href="https://www.dbei.med.upenn.edu/bio/danielle-mowery-phd-famia">Dr. Danielle Mowery</a> as a postdoctoral researcher at the Institute for Biomedical Informatics, University of Pennsylvania. My research uses AI to decode health records, aiming to transform patient care and uncover the hidden factors shaping health outcomes. I am also a Master's student in the Biomedical Informatics program of <a href="https://www.med.upenn.edu/">Perelman School of Medicine</a>.
 </p>
 
-<p>In the<a href="https://web.sas.upenn.edu/trueswell-lab/"> Language Learning Lab</a>, I worked with <a href="https://web.sas.upenn.edu/trueswell-lab/labmembers/trueswell/"> Dr. John Trueswell</a> on how symmetry is represented in language and cognition using novel paradigms with eye-tracking.
-<space>
+<p>In the <a href="https://web.sas.upenn.edu/trueswell-lab/">Language Learning Lab</a>, I worked with <a href="https://web.sas.upenn.edu/trueswell-lab/labmembers/trueswell/">Dr. John Trueswell</a> on how symmetry is represented in language and cognition using novel paradigms with eye-tracking.</p>
 <p>I am affiliated with <a href="https://ibi.med.upenn.edu/">the Institute for Biomedical Informatics</a> at <a href="https://www.pennmedicine.org/">Penn Medicine</a>, <a href="https://www.research.chop.edu/car/">the Center for Autism Research</a> at <a href="https://www.research.chop.edu/">CHOP</a> (Children's Hospital of Philadelphia), and <a href="https://mackinstitute.wharton.upenn.edu/">the Mack Institute</a> at <a href="https://www.wharton.upenn.edu/">the Wharton School</a>.</p>
 
-<space>
-<p>My M.A. (Master of Arts) degree in Linguistics is from <a href="https://linguistics.bogazici.edu.tr/">Boğaziçi University</a>, where I studied with <a href="https://linguistics.bogazici.edu.tr/mine-nakipoglu/">Dr. Mine Nakipoğlu</a> and <a href="https://linguistics.bogazici.edu.tr/sumru-ozsoy/">Dr. Sumru Özsoy</a> on the syntactic structure of focus particles in Turkish. 
-
-<space>
-Before that, I had a B.A. degree in Business Administration from <a href="https://www.ku.edu.tr/en/">Koç University</a>. Following my undergraduate degree, I spent some time in the industry and managed large sales teams at <a href="https://www.unilever.com/">Unilever</a>. During this experience, I had the chance to get to know so many wonderful people all over Turkey, speaking many different languages and dialects. I am grateful to all of them, as they helped me find out that language science is my passion.<br>
-
-<br>
-<space>
+<p>My M.A. (Master of Arts) degree in Linguistics is from <a href="https://linguistics.bogazici.edu.tr/">Boğaziçi University</a>, where I studied with <a href="https://linguistics.bogazici.edu.tr/mine-nakipoglu/">Dr. Mine Nakipoğlu</a> and <a href="https://linguistics.bogazici.edu.tr/sumru-ozsoy/">Dr. Sumru Özsoy</a> on the syntactic structure of focus particles in Turkish.
+Before that, I had a B.A. degree in Business Administration from <a href="https://www.ku.edu.tr/en/">Koç University</a>. Following my undergraduate degree, I spent some time in the industry and managed large sales teams at <a href="https://www.unilever.com/">Unilever</a>. During this experience, I had the chance to get to know so many wonderful people all over Turkey, speaking many different languages and dialects. I am grateful to all of them, as they helped me find out that language science is my passion.</p>
 
 <!-- Images Section -->
-<br><br>
 
 <div class="photo-row">
   <img class="ph-land" src="/assets/images/picture1.jpg" alt="Ugurcan Vurgun working at a desk">
