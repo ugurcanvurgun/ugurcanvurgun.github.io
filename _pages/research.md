@@ -9,6 +9,9 @@ classes: wide
 ---
 
 ## Publications
+- Huang, A.\*, **Vurgun, U.**\*, Thompson, A., Kuo, P., Ye, M., Batugo, A., Smith, A. M., Xia, C., Mowery, D., & Ky, B. (2026). Extraction of social determinants of health from patient-reported and clinician-documented measures using large language models: Algorithm development and validation. *JMIR Medical Informatics, 14*, e99147. [https://doi.org/10.2196/99147](https://doi.org/10.2196/99147) (\*co-first authors)
+- Ketchem, C. J., **Vurgun, U.**, Wang, A., Thomas, S., Batugo, A., Pandolfino, J. E., Falk, G. W., Lynch, K. L., Dellon, E. S., Mowery, D. L., & Lewis, J. D. (in press). Development and validation of a large language model case identification strategy for eosinophilic esophagitis. *Gastro Hep Advances*. [Article](https://www.ghadvances.org/article/S2772-5723(26)00092-0/fulltext)
+- Donnelly, H. K., Brown, G. K., Green, K. L., **Vurgun, U.**, Hwang, S., Schriver, E., Steinberg, M., Reilly, M. E., Mehta, H., Labouliere, C., Oquendo, M. A., Mandell, D., & Mowery, D. L. (2026). Automated safety plan scoring in outpatient mental health settings using large language models: Exploratory study. *JMIR Mental Health, 13*(1), e79010. [https://doi.org/10.2196/79010](https://doi.org/10.2196/79010)
 
 -  **Vurgun, U.**, Ji, Y., & Papafragou, A. (2024). Aspectual processing shifts visual event apprehension. *Cognitive Science, 48*(6), e13476. [https://doi.org/10.1111/cogs.13476](https://doi.org/10.1111/cogs.13476)
 
