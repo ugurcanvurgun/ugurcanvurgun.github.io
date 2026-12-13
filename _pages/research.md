@@ -47,7 +47,7 @@ classes: wide
 
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2025). (A)telic Diversity: Evidence from a Novel Meaning Categorization Task. Poster presentation at the 38th Annual Conference on Human Sentence Processing, University of Maryland, College Park, USA.
 
-- **Vurgun, U.**, Kaviyarasu, A., Hwang, S., Acevedo, A., Abella, B. S., Mitchell, O. J. L., & Mowery, D. L. (2024). Reliability in AI-assisted critical care: Assessing large language model robustness and instruction following for cardiac arrest identification. AIM-FM: Advancements In Medical Foundation Models: Explainability, Robustness, Security, and Beyond Workshop. 38th Conference on Neural Information Processing Systems (NeurIPS 2024).
+- **Vurgun, U.**, Hwang, S., & Mowery, D. L. (2024). Reliability in AI-assisted critical care: Assessing large language model robustness and instruction following for cardiac arrest identification. AIM-FM: Advancements In Medical Foundation Models: Explainability, Robustness, Security, and Beyond Workshop. 38th Conference on Neural Information Processing Systems (NeurIPS 2024).
 
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2024).  Detecting event construal shifts in aspectual coercion. Oral presentation at the 46th Annual Meeting of the Cognitive Science Society, Rotterdam, Netherlands. 
 
