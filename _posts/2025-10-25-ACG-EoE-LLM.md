@@ -4,7 +4,7 @@ title: "ACG 2025: Large Language Models for Eosinophilic Esophagitis Detection"
 permalink: /ACG2025-EoE-LLM/
 ---
 
-We are presenting a poster at the American College of Gastroenterology (ACG) Annual Scientific Meeting, which will be held October 24–29, 2025, in Phoenix, AZ.
+We presented a poster at the American College of Gastroenterology (ACG) Annual Scientific Meeting, held October 24–29, 2025, in Phoenix, AZ.
 
 <div style="text-align:center;">
     <a href="https://acg2025.eventscribe.net/index.asp">
@@ -19,13 +19,13 @@ We are presenting a poster at the American College of Gastroenterology (ACG) Ann
 **Authors:**
 - Corey James Ketchem
 - Ugurcan Vurgun
-- Andrew Wang
-- Sarah Thomas
-- Alexis Batugo
+- Agnes Wang
+- Sunil Thomas
+- Ashley Batugo
 - Gary W. Falk
-- Kristel L. Lynch
+- Kristle L. Lynch
 - Evan S. Dellon
-- Danica L. Mowery
+- Danielle L. Mowery
 - James D. Lewis
 
 **Publication:** *American Journal of Gastroenterology*. 2025; Abstract P2739.
