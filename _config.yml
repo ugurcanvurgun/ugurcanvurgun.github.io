@@ -20,7 +20,7 @@ title                    : "Exploring the Mind Through Language"
 title_separator          : "-"
 subtitle                 : 
 name                     : "Dr. Uğurcan Vurgun, PhD, MA"
-description              : "Personal website for Dr. Uğurcan Vurgun, PhD, MA #language #cognition #NLP #AI #ML #bioinformatics #Autism, #PennIBI, #PennMedicine, #Wharton"
+description              : "Personal website of Dr. Uğurcan Vurgun, Data Scientist at Alexa, Amazon. Research on language, cognition, and AI for health."
 url                      : "https://ugurcanvurgun.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : ugurcanvurgun/ugurcanvurgun.github.io # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -106,13 +106,19 @@ analytics:
 author:
   name             : "Dr. Uğurcan Vurgun, PhD, MA"
   avatar           : /assets/images/bio-photo.jpg # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Postdoctoral Research Fellow @ PennMedicine, pronounced like [oorJohn],  #PennIBI #Wharton #PennNLP"
+  bio              : "Data Scientist at Alexa, Amazon. Previously Postdoctoral Research Fellow at Penn Medicine. Name pronounced oor-JOHN."
   location         : "Philadelphia, PA"
   email            :
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:ugurcan.vurgun@gmail.com"
+    - label: "Amazon Science"
+      icon: "fab fa-fw fa-amazon"
+      url: "https://www.amazon.science/author/ugurcan-vurgun"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0000-0001-6021-4316"
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
       url: "https://scholar.google.com/citations?user=F0MV1vQAAAAJ&hl=en"
@@ -284,6 +290,7 @@ defaults:
       layout: single
       author_profile: true
       read_time: false
+      show_date: true
       comments: # true
       share: false
       related: false
