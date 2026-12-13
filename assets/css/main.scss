@@ -71,3 +71,8 @@ p + .photo-row,
 .photo-row:first-of-type {
   margin-top: 2em;
 }
+
+/* The site title in the masthead already shows the name, so hide the repeat in the sidebar */
+.author__name {
+  display: none;
+}
