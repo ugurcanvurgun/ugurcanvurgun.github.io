@@ -5,6 +5,10 @@ search: false
 
 @charset "utf-8";
 
+// Accent color: Penn blue (overrides the skin default red)
+$primary-color: #011f5b;
+
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -17,7 +21,8 @@ a {
 
 a:hover,
 a:focus {
-  color: #cc0000; /* red */
+  color: #011f5b !important; /* Penn blue */
+  text-decoration: underline;
 }
 
 
