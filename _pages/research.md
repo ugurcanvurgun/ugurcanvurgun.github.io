@@ -38,8 +38,6 @@ classes: wide
 
 ## Presentations
 
--  Ketchem, C. J., **Vurgun, U.**, Wang, A., Thomas, S., Batugo, A., Falk, G. W., Lynch, K. L., Dellon, E. S., Mowery, D. L., & Lewis, J. D. (2025). Large language models combined with a single diagnostic code detect eosinophilic esophagitis in electronic health records with high accuracy. *American Journal of Gastroenterology*, Abstract P2739. Presented at the American College of Gastroenterology Annual Scientific Meeting, Phoenix, AZ.
-- Ketchem, C. J., Dash, A., **Vurgun, U.**, Wang, A., Thomas, S., Batugo, A., Falk, G. W., Lynch, K. L., Dellon, E. S., Mowery, D. L., & Lewis, J. D. (2025). Diagnostic codes performance for identification of eosinophilic gastrointestinal diseases varies by reference standard definition and disease subtype. *American Journal of Gastroenterology, 120*(10S2), Abstract S920. Presented at the American College of Gastroenterology Annual Scientific Meeting, Phoenix, AZ.
 
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2025). Mapping between telicity and event representations. Poster presentation at the 47th Annual Meeting of the Cognitive Science Society, San Francisco, California. 
 
