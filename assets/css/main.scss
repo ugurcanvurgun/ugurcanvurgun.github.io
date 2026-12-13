@@ -49,18 +49,15 @@ a:focus {
   margin-bottom: 20px;
 }
 .photo-row img {
+  width: 260px;
   max-width: 100%;
+  aspect-ratio: 4 / 3;
   height: auto;
   margin: 0;
   object-fit: cover;
   border-radius: 4px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
 }
-.photo-row .ph-land    { width: 285px; aspect-ratio: 356 / 200; }
-.photo-row .ph-land-sm { width: 249px; aspect-ratio: 249 / 160; }
-.photo-row .ph-port    { width: 300px; aspect-ratio: 2 / 3; }
-.photo-row .ph-square  { width: 250px; aspect-ratio: 1 / 1; }
-.photo-row .ph-wide    { width: 487px; aspect-ratio: 487 / 300; }
 
 /* Primary button: keep text readable despite the global link color rule */
 .btn--primary,

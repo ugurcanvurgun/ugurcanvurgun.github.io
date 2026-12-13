@@ -28,15 +28,10 @@ I have a Ph.D. from the University of Pennsylvania, where I worked with <a href=
 Before that, I had a B.A. degree in Business Administration from <a href="https://www.ku.edu.tr/en/">Koç University</a>. Following my undergraduate degree, I spent some time in the industry and managed large sales teams at <a href="https://www.unilever.com/">Unilever</a>. During this experience, I had the chance to get to know so many wonderful people all over Turkey, speaking many different languages and dialects. I am grateful to all of them, as they helped me find out that language science is my passion.</p>
 
 <!-- Images Section -->
-
 <div class="photo-row">
-  <img class="ph-land" src="/assets/images/picture1.jpg" alt="Ugurcan Vurgun working at a desk">
-  <img class="ph-land-sm" src="/assets/images/picture4.jpg" alt="Ugurcan Vurgun giving a talk">
-  <img class="ph-land" src="/assets/images/picture5.jpg" alt="Ugurcan Vurgun by the Bosphorus">
-</div>
-<div class="photo-row">
-  <img class="ph-port" src="/assets/images/Vurgun_Elidor.jpg" alt="Ugurcan Vurgun at an event">
-</div>
-<div class="photo-row">
-  <img class="ph-wide" src="/assets/images/picture6.jpg" alt="Ugurcan Vurgun with sales teams at Unilever">
+  <img src="/assets/images/picture1.jpg" alt="Ugurcan Vurgun working at a desk">
+  <img src="/assets/images/picture4.jpg" alt="Ugurcan Vurgun giving a talk">
+  <img src="/assets/images/picture5.jpg" alt="Ugurcan Vurgun by the Bosphorus">
+  <img src="/assets/images/Vurgun_Elidor.jpg" alt="Ugurcan Vurgun at an event" style="object-position: 50% 28%;">
+  <img src="/assets/images/picture6.jpg" alt="Ugurcan Vurgun with sales teams at Unilever">
 </div>
