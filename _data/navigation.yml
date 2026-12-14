@@ -1,18 +1,14 @@
 # main links
 main:
-  - title: 'News'
-    url: /posts/
   - title: "About"
     url: /about/
   - title: "Research"
     url: /research/
   - title: "Teaching"
     url: /teaching/
-  - title: "CV"
-    url: /cv/
   - title: "Consulting"
     url: /consulting/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "CV"
+    url: /cv/
+  - title: "News"
+    url: /posts/

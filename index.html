@@ -1,4 +1,25 @@
 ---
-layout: home
+layout: single
 author_profile: true
+classes: wide
 ---
+
+<p class="lead">
+I study how language shapes the way people represent events, and how language models can be used to analyze clinical text.
+</p>
+
+<p>
+I received my Ph.D. from the University of Pennsylvania in 2024, where I worked with <a href="https://www.langcoglab.com/current-lab-members">Anna Papafragou</a> on aspect and event representation, and with <a href="https://web.sas.upenn.edu/trueswell-lab/labmembers/trueswell/">John Trueswell</a> on symmetry in language and cognition. I then worked as a postdoctoral researcher with <a href="https://www.dbei.med.upenn.edu/bio/danielle-mowery-phd-famia">Danielle Mowery</a> at the Institute for Biomedical Informatics, Penn Medicine, on language models for electronic health records. I am currently a Master's student in Biomedical Informatics at the <a href="https://www.med.upenn.edu/">Perelman School of Medicine</a> and a Data Scientist at Alexa, Amazon.
+</p>
+
+<p>
+<a href="/about/">About</a> &middot; <a href="/research/">Publications</a> &middot; <a href="/cv/">CV</a>
+</p>
+
+<h3 class="archive__subtitle">News</h3>
+<div class="entries-list">
+  {% for post in site.posts limit:5 %}
+    {% include archive-single.html type="list" %}
+  {% endfor %}
+</div>
+<p><a href="/posts/">All news</a></p>

@@ -12,7 +12,7 @@
 
 # theme                  : "minimal-mistakes-jekyll"
 # remote_theme           : "mmistakes/minimal-mistakes"
-minimal_mistakes_skin    : "contrast" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
 locale                   : "en-US"
@@ -20,7 +20,7 @@ title                    : "Dr. Uğurcan Vurgun, PhD, MA"
 title_separator          : "-"
 subtitle                 : 
 name                     : "Dr. Uğurcan Vurgun, PhD, MA"
-description              : "Personal website of Dr. Uğurcan Vurgun, Data Scientist at Alexa, Amazon. Research on language, cognition, and AI for health."
+description              : "Personal website of Dr. Uğurcan Vurgun. Research on language, cognition, and clinical natural language processing."
 url                      : "https://ugurcanvurgun.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : ugurcanvurgun/ugurcanvurgun.github.io # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -106,7 +106,7 @@ analytics:
 author:
   name             : "Dr. Uğurcan Vurgun, PhD, MA"
   avatar           : /assets/images/bio-photo.jpg # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Data Scientist at Alexa, Amazon. Previously Postdoctoral Research Fellow at Penn Medicine. Name pronounced oor-JOHN."
+  bio              : "Ph.D., University of Pennsylvania. Master's student in Biomedical Informatics, Perelman School of Medicine. Previously Postdoctoral Research Fellow, Penn Medicine. Data Scientist, Alexa, Amazon. Name pronounced oor-JOHN."
   location         : "Seattle, WA"
   email            :
   links:
@@ -128,28 +128,13 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/ugurcanvurgun"
-    #- label: "LinkedIn"
-     # icon: "fab fa-linkedin"
-      # url: "https://www.linkedin.com/in/ugurcanvurgun/"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/ugurcanvurgun/"
 
 # Site Footer
 footer:
   links:
-    #- label: "Facebook"
-     # icon: "fab fa-fw fa-facebook-square"
-      # url:
-    - label: "GitHub"
-      icon: "https://github.com/ugurcanvurgun"
-      # url:
-    #- label: "LinkedIn"
-     # icon: "fab fa-linkedin"
-      # url: "https://www.linkedin.com/in/ugurcanvurgun/"
-    - label: "Bitbucket"
-      icon: "fab fa-fw fa-bitbucket"
-      # url:
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      # url:
 
 
 # Reading Files
@@ -218,8 +203,8 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
+# paginate: 5 # amount of posts to show
+# paginate_path: /page:num/
 timezone: America/New_York
 
 
