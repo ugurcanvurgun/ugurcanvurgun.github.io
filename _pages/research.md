@@ -40,10 +40,15 @@ My research has two main areas. In language and cognition, I study how linguisti
 
 ## Presentations
 
+### 2025
+
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2025). Mapping between telicity and event representations. Poster presentation at the 47th Annual Meeting of the Cognitive Science Society, San Francisco, California. 
 - **Vurgun, U.**, Cho, S., Fusaroli, R., Pelella, M. R., Knox, A., Hauptmann, A., Covello, M., Madya, M., Lyons, M., Lee, A., Fulop, L., Russell, A., Hicks, G., Fiumara, J., Pandey, J., Tunç, B., Sariyanidi, E., Liberman, M., Schultz, R. T., & Parish-Morris, J. (May, 2025). Sex-Specific Clustering in Autism: Implications for Female Identification and Assessment. Poster presentation at International Society for Autism Research Annual Meeting (INSAR 2025), Seattle, Washington.
 - Cho, S., **Vurgun, U.**, Fusaroli, R., Pelella, M. R., Knox, A., Hauptmann, A., Covello, M., Madya, M., Lyons, M., Lee, A., Fulop, L., Russell, A., Hicks, G., Fiumara, J., Pandey, J., Tunç, B., Sariyanidi, E., Liberman, M., Schultz, R. T., & Parish-Morris, J. (May, 2025). "Taking the temperature" of natural conversations in Autism plus ADHD: a trans diagnostic sentiment analysis. Poster presentation at International Society for Autism Research Annual Meeting (INSAR 2025), Seattle, Washington. 
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2025). (A)telic Diversity: Evidence from a Novel Meaning Categorization Task. Poster presentation at the 38th Annual Conference on Human Sentence Processing, University of Maryland, College Park, USA.
+
+### 2024
+
 - **Vurgun, U.**, Hwang, S., & Mowery, D. L. (2024). Reliability in AI-assisted critical care: Assessing large language model robustness and instruction following for cardiac arrest identification. AIM-FM: Advancements In Medical Foundation Models: Explainability, Robustness, Security, and Beyond Workshop. 38th Conference on Neural Information Processing Systems (NeurIPS 2024).
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2024).  Detecting event construal shifts in aspectual coercion. Oral presentation at the 46th Annual Meeting of the Cognitive Science Society, Rotterdam, Netherlands. 
 - **Vurgun, U.**, Yun, H., Landau, B., & Trueswell, J. (2024).  Real-time processing of symmetrical predicates: Semantic categorization over time. Poster presentation at the 46th Annual Meeting of the Cognitive Science Society, Rotterdam, Netherlands. 
@@ -59,12 +64,24 @@ My research has two main areas. In language and cognition, I study how linguisti
 - **Vurgun, U.**, Cho, S., Fusaroli, R., Ip, M. H. K., Pelella, M. R., Knox, A., Hauptmann, A., Covello, M., Madya, M., Lyons, M., Lee, A., Schillinger, S., Fulop, L., Adeniyi, H., Russell, A., Fiumara, J., Hicks, G., Anello, O., Walker, K., Tunç, B., Sariyanidi, E., Liberman, M., Schultz, R. T., & Parish-Morris, J. (2024). Automatic classification of autism using automatic speech recognition and large language models (LLMs). Poster presentation at Meeting on Language and Autism, Durham, NC.
 - Cho, S., **Vurgun, U.**, Fusaroli, R., Ip, M. H. K., Pelella, M.R., Knox, A., Hauptmann, A., Covello, M., Madya, M., Lyons, M., Lee, A., Schillinger, S., Fulop, L., Russell, A., Hicks, G., Fiumara, J., Pandey, J., Tunç, B., Sariyanidi, E., Liberman, M., Schultz, R. T., & Parish-Morris, J. (2024). Autistic teens’ word choice differs from neurotypical peers and teens with attention-deficit/hyperactivity disorder (ADHD) in a natural conversation task. Poster presentation at Meeting on Language and Autism, Durham, NC.
 - Ip, M. H. K., Putnam, O. C., Cho, S., **Vurgun, U.**, Lyons, M., Knox, A., Hauptmann, A., Covello, M., Fulop, L., Russell, A., Walker, K., Miller, J., Fiumara, J., Fusaroli, R., Chatham, C., Cieri, C., Lee, A., Liberman, M., Schultz, R. T., & Parish-Morris, J. (2024). Does speech prosody differ in a socially unengaging task? Preliminary findings from autistic and non-autistic children’s verbal counting. Poster presentation at Meeting on Language in Autism, Durham, NC.
+
+### 2023
+
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2023). Aspectual processing and event perception. Poster presentation at the 36th Annual Conference on Human Sentence Processing, University of Pittsburgh.
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2023). Lexical aspect maps onto event apprehension. Poster presentation at the 9th Mid-Atlantic Colloquium of Studies in Meaning (MACSIM), University of Pennsylvania, Philadelphia.
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2023). Aspectual framing of events shifts online event apprehension. Poster presentation at at the 98th Annual Meeting of the Linguistic Society of America, Denver, CO.
+
+### 2022
+
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2022). Lexical aspect maps onto event apprehension. Oral presentation at the 2nd Experiments in Linguistic Meaning Conference, University of Pennsylvania.
 - **Vurgun, U.**, Ji, Y., & Papafragou, A. (2022). Linguistic aspect constrains event apprehension. Poster presentation at the 44th Annual Meeting of the Cognitive Science Society, Toronto, Canada.
+
+### 2020
+
 - **Vurgun, U.** (2020). Both locative alternation variants in Turkish are change-of-state predicates with ResultPs. Oral presentation at the 4th Conference of Central Asian Language and Linguistics, Indiana University.
+
+### 2019
+
 - **Vurgun, U.** (2019). A lexical-typological approach explaining the limited existence of locative alternation in Turkish. Poster presentation at the 4th Workshop on Turkic and Languages in Contact with Turkic (Tu+4), NYU.
 
 ## Fellowships and Awards
