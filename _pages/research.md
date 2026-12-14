@@ -7,7 +7,7 @@ collection: research
 entries_layout: grid
 classes: wide
 ---
-My research has two main areas. In language and cognition, I study how linguistic aspect relates to event representation, and how symmetry is represented in language, using behavioral and eye-tracking methods. In biomedical informatics, I develop and evaluate language models for clinical text, including electronic health records, and I have analyzed speech in autism.
+My research has covered three areas. In language and cognition, I study how linguistic aspect relates to event representation, and how symmetry is represented in language, using behavioral and eye-tracking methods. In biomedical informatics, I develop and evaluate language models for clinical text, including electronic health records, and I have analyzed speech in autism. In conversational AI, I work on evaluation and alignment of language-model-based assistants.
 
 ## Publications
 
