@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "LLMs at Penn Medicine Research Day"
+title: "Penn Medicine Research Day, 2024: LLMs for Cardiac Arrest Identification"
 permalink: /presentations/MedicineResearchDay2024/
 ---
 

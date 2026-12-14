@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "What Clinical Notes Miss: LLMs and Social Determinants of Health"
+title: "JMIR Medical Informatics, 2026: Extraction of Social Determinants of Health with LLMs"
 permalink: /JMIR2026-SDOH-LLM/
 ---
 

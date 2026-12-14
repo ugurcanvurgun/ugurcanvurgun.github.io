@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "New Paper: Automated Safety Plan Scoring with Large Language Models"
+title: "JMIR Mental Health, 2026: Automated Safety Plan Scoring with Large Language Models"
 permalink: /JMIR2026-Safety-Plan-Scoring-LLM/
 ---
 

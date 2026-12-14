@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "ACG 2025: Large Language Models for Eosinophilic Esophagitis Detection"
+title: "American College of Gastroenterology (ACG) Annual Meeting, 2025"
 permalink: /ACG2025-EoE-LLM/
 ---
 

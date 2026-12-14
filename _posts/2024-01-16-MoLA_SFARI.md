@@ -1,6 +1,6 @@
 ---
 layout: single
-title:  "SFARI Travel Award for MoLA 2024"
+title: "SFARI Travel Award for MoLA, 2024"
 permalink: /MoLA_SFARI/
 
 ---

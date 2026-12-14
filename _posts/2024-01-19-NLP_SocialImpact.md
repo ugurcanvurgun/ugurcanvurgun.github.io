@@ -1,6 +1,6 @@
 ---
 layout: single
-title:  "NLP for Social Good: Insights from Gun Violence Dataset"
+title: "Language Models for Annotating Gun Violence News Data"
 permalink: /NLP_SocialImpact/
 
 ---

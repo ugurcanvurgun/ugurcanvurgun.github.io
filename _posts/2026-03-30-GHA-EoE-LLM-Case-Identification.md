@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Paper Published: LLM-Based Case Identification for Eosinophilic Esophagitis"
+title: "Gastro Hep Advances, 2026: LLM-Based Case Identification for Eosinophilic Esophagitis"
 permalink: /GHA2026-EOE-LLM-Case-Identification/
 ---
 
