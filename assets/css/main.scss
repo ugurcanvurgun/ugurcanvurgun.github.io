@@ -157,7 +157,24 @@ p + .photo-row,
 .sidebar .author__urls li {
   color: $muted-text-color;
 }
+/* Small screens: same photo treatment as desktop, in a small portrait frame */
+.author__avatar {
+  width: 56px;
+  height: auto;
+}
+.author__avatar img {
+  width: 56px;
+  max-width: 56px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: 2px;
+  filter: saturate(0.65);
+}
 @include breakpoint($large) {
+  .author__avatar {
+    width: auto;
+  }
   .author__avatar img {
     max-width: 100%;
     width: 100%;
@@ -187,4 +204,18 @@ p + .photo-row,
 /* ---- Publication and teaching lists ---- */
 .page__content ul li {
   margin-bottom: 0.5em;
+}
+
+/* ---- Links inside headings (e.g. Consulting entries) take the heading color ---- */
+.page__content h2 a:not(.btn),
+.page__content h3 a:not(.btn),
+.page__content h4 a:not(.btn) {
+  color: inherit !important;
+  border-bottom: 1px solid rgba(1, 31, 91, 0.35);
+}
+.page__content h2 a:not(.btn):hover,
+.page__content h3 a:not(.btn):hover,
+.page__content h4 a:not(.btn):hover {
+  text-decoration: none;
+  border-bottom-color: $primary-color;
 }
