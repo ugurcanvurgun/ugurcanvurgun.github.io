@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "LLMs on Penn Medicine Research Day!"
+title: "LLMs at Penn Medicine Research Day"
 permalink: /presentations/MedicineResearchDay2024/
 ---
 
 
-Our work on leveraging large language models (LLMs) to optimize clinical text analysis for in-hospital cardiac arrest (IHCA) identification was presented by Aarthi Kaviyarasu at Penn Medicine Research Day in Philadelphia, PA. 🏥✨
+Our work on leveraging large language models (LLMs) to optimize clinical text analysis for in-hospital cardiac arrest (IHCA) identification was presented by Aarthi Kaviyarasu at Penn Medicine Research Day in Philadelphia, PA.
 
 ### Objective
 
@@ -37,7 +37,7 @@ To determine if using LLMs for analysis of electronic health record (EHR) notes 
 
 ### Discussion
 
-This study demonstrates the potential efficacy of leveraging LLMs to automatically classify IHCA from discharge summaries and improve precision with n-shot learning. These findings suggest that such technologies can be effective in real-world clinical settings, providing a scalable solution to improve patient outcomes and quality improvement efforts.
+This study examines the use of LLMs to automatically classify IHCA from discharge summaries and shows that precision improved with n-shot learning. These findings suggest that such technologies may be useful in clinical settings and for quality improvement efforts.
 
 ### Future Directions
 
@@ -54,5 +54,3 @@ This study demonstrates the potential efficacy of leveraging LLMs to automatical
 - Danielle L. Mowery, PhD, MS, MS
 - Benjamin S. Abella, MD, MPhil
 - Oscar J. L. Mitchell, MD, MSCE
-
-Stay tuned for more updates and future publications! 📖🔍
