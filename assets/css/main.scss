@@ -176,8 +176,8 @@ p + .photo-row,
     width: auto;
   }
   .author__avatar img {
-    max-width: 100%;
-    width: 100%;
+    max-width: 220px;
+    width: 220px;
     aspect-ratio: 4 / 5;
     object-fit: cover;
     object-position: 50% 15%;
@@ -218,4 +218,9 @@ p + .photo-row,
 .page__content h4 a:not(.btn):hover {
   text-decoration: none;
   border-bottom-color: $primary-color;
+}
+
+/* News list titles are links inside h2; keep them without the heading-link underline */
+.archive__item-title a {
+  border-bottom: 0;
 }
