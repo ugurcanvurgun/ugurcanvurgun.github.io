@@ -106,7 +106,7 @@ analytics:
 author:
   name             : "Dr. Uğurcan Vurgun, PhD, MA"
   avatar           : /assets/images/bio-photo.jpg # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Data Scientist, Alexa, Amazon: LLM evaluation and model alignment. Ph.D., University of Pennsylvania. M.S. student in Biomedical Informatics, Perelman School of Medicine. Previously Postdoctoral Research Fellow, Penn Medicine. Name pronounced oor-JOHN."
+  bio              : "Ph.D., University of Pennsylvania. M.S. student in Biomedical Informatics, Perelman School of Medicine. Previously Postdoctoral Research Fellow, Penn Medicine. Data Scientist, Alexa, Amazon (evaluation of conversational AI). Name pronounced oor-JOHN."
   location         : "Seattle, WA"
   email            :
   links:

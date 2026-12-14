@@ -17,32 +17,12 @@ classes: wide
     </a>
 </div>
 
-I am a Data Scientist at Amazon (Alexa), working on human evaluation, LLM evaluation, and model alignment for conversational AI.
-
-## What I work on
-
-- **LLM evaluation:** Multi-turn, goal-level evaluation of conversational assistants across 13+ languages, including text, voice, and on-screen outputs.
-- **Evaluation datasets:** Taxonomies, stratified sampling, holdouts, and synthetic seed data screened for leakage and grounded in real usage.
-- **User simulation:** Evaluating simulator realism and measuring whether simulation errors could change A/B test conclusions.
-- **Human and AI labeling:** Routing evaluation tasks between LLM judges, smaller local models, and expert annotators to reduce cost while preserving quality.
-- **Multimodal pipelines:** Converting screenshots and other multimodal inputs into evaluation-ready data with automated quality gates.
-- **Failure diagnosis:** Identifying where and why conversations fail, and connecting evaluation findings to actionable model improvements.
-- **Statistical decision-making:** Power analysis, sample sizing, Bayesian decision rules, inter-rater reliability, and capacity planning for launch evaluations.
-
-## Making evaluation actionable
-
-I care about making results usable. A metric only matters if researchers, engineers, and product teams can trust it, understand it, and act on it.
-
-I am interested in LLM evaluation, model alignment, scalable oversight, user simulation, and the human side of AI.
-
-## Background
-
 <p>
-I hold a Ph.D. in Cognitive Psychology and Psycholinguistics from the University of Pennsylvania, where I worked with <a href="https://www.langcoglab.com/current-lab-members">Dr. Anna Papafragou</a> and studied how people understand language and events in real time, using behavioral and computational models. That cognitive-science perspective shapes how I evaluate AI systems that generate language and interact with people.
+I hold a Ph.D. in Cognitive Psychology and Psycholinguistics from the University of Pennsylvania, where I worked with <a href="https://www.langcoglab.com/current-lab-members">Dr. Anna Papafragou</a> and studied how people understand language and events in real time, using behavioral and computational models. I then worked with <a href="https://www.dbei.med.upenn.edu/bio/danielle-mowery-phd-famia">Dr. Danielle Mowery</a> as a postdoctoral researcher at the Institute for Biomedical Informatics, University of Pennsylvania, where my research applied AI to health records to study the factors that shape health outcomes. I am also completing an M.S. in Biomedical Informatics at the <a href="https://www.med.upenn.edu/">Perelman School of Medicine</a>.
 </p>
 
 <p>
-I then worked with <a href="https://www.dbei.med.upenn.edu/bio/danielle-mowery-phd-famia">Dr. Danielle Mowery</a> as a postdoctoral researcher at the Institute for Biomedical Informatics, University of Pennsylvania, where my research applied AI to health records to study the factors that shape health outcomes. I am also completing an M.S. in Biomedical Informatics at the <a href="https://www.med.upenn.edu/">Perelman School of Medicine</a>.
+I am currently a Data Scientist at Amazon (Alexa), where I work on human evaluation, LLM evaluation, and model alignment for conversational AI. My research interests include LLM evaluation, model alignment, scalable oversight, user simulation, and the human side of AI. A cognitive-science perspective shapes how I evaluate AI systems that generate language and interact with people.
 </p>
 
 <p>In the <a href="https://web.sas.upenn.edu/trueswell-lab/">Language Learning Lab</a>, I worked with <a href="https://web.sas.upenn.edu/trueswell-lab/labmembers/trueswell/">Dr. John Trueswell</a> on how symmetry is represented in language and cognition using novel paradigms with eye-tracking.</p>
