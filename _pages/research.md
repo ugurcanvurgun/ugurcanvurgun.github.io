@@ -98,17 +98,22 @@ My research has covered three areas. In language and cognition, I study how ling
 
 ## Reviewing
 
-- Association for Computational Linguistics (ACL Rolling Review)
-- American Medical Informatics Association (AMIA) – Amplify Informatics Conference
-- JACC: CardioOncology (Journal of the American College of Cardiology (JACC))
-- Open Mind: Discoveries in Cognitive Science 
-- Psycho-Oncology: Journal of the Psychological, Social and Behavioral Dimensions of Cancer
-- Journal of Clinical and Translational Science
+**Journals**
+
 - Allergy: The official journal of the European Academy of Allergy and Clinical Immunology (EAACI)
-- Pacific Symposium on Biocomputing
-- AI and Machine Learning in Clinical Medicine:​​ Bridging or Separating Model Intelligence and Human Expertise (Pacific Symposium on Biocomputing)
 - BioData Mining
-- American Psychological Association (APA)
+- Folia Linguistica
+- JACC: CardioOncology (Journal of the American College of Cardiology (JACC))
+- Journal of Clinical and Translational Science
+- Journal of Evaluation in Clinical Practice
+- Open Mind: Discoveries in Cognitive Science
+- Psycho-Oncology: Journal of the Psychological, Social and Behavioral Dimensions of Cancer
+
+**Conferences and workshops**
+
+- American Medical Informatics Association (AMIA) – Amplify Informatics Conference
 - The Annual Conference of Cognitive Science Society (CogSci)
 - Annual Conference of the Society for Human Sentence Processing (HSP)
-- Folia Linguistica
+- Association for Computational Linguistics (ACL Rolling Review)
+- Pacific Symposium on Biocomputing
+- AI and Machine Learning in Clinical Medicine: Bridging or Separating Model Intelligence and Human Expertise (Pacific Symposium on Biocomputing)
