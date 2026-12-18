@@ -184,6 +184,8 @@ p + .photo-row,
     padding: 0;
     border: 0;
     border-radius: 2px;
+    /* line up the photo's top edge with the first line of text, not its line box */
+    margin-top: 10px;
     /* the studio background is saturated; mute it slightly */
     filter: saturate(0.65);
   }
